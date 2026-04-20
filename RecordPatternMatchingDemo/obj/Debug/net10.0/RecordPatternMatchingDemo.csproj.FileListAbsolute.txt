@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\bin\Debug\net10.0\RecordPatternMatchingDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\bin\Debug\net10.0\RecordPatternMatchingDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\bin\Debug\net10.0\RecordPatternMatchingDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\bin\Debug\net10.0\RecordPatternMatchingDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\bin\Debug\net10.0\RecordPatternMatchingDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\obj\Debug\net10.0\RecordPatternMatchingDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\obj\Debug\net10.0\RecordPatternMatchingDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\obj\Debug\net10.0\RecordPatternMatchingDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\obj\Debug\net10.0\RecordPatternMatchingDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\obj\Debug\net10.0\RecordPatternMatchingDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\obj\Debug\net10.0\refint\RecordPatternMatchingDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\obj\Debug\net10.0\RecordPatternMatchingDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\obj\Debug\net10.0\RecordPatternMatchingDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordPatternMatchingDemo\obj\Debug\net10.0\ref\RecordPatternMatchingDemo.dll

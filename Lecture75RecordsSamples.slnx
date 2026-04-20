@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="AdvancedRecordsDemo/AdvancedRecordsDemo.csproj" />
+  <Project Path="CompleteRecordsTeachingSample/CompleteRecordsTeachingSample.csproj" />
+  <Project Path="PositionalRecordsDemo/PositionalRecordsDemo.csproj" />
+  <Project Path="RecordBasicsDemo/RecordBasicsDemo.csproj" />
+  <Project Path="RecordEqualityDemo/RecordEqualityDemo.csproj" />
+  <Project Path="RecordImmutabilityDemo/RecordImmutabilityDemo.csproj" />
+  <Project Path="RecordInheritanceDemo/RecordInheritanceDemo.csproj" />
+  <Project Path="RecordMethodsDemo/RecordMethodsDemo.csproj" />
+  <Project Path="RecordPatternMatchingDemo/RecordPatternMatchingDemo.csproj" />
+  <Project Path="RecordStudentExercise/RecordStudentExercise.csproj" />
+  <Project Path="RecordsVsClassesDemo/RecordsVsClassesDemo.csproj" />
+  <Project Path="RecordValidationDemo/RecordValidationDemo.csproj" />
+  <Project Path="RecordWithExpressionDemo/RecordWithExpressionDemo.csproj" />
+  <Project Path="RefactorClassToRecordDemo/RefactorClassToRecordDemo.csproj" />
+  <Project Path="SchoolRecordsMiniProject/SchoolRecordsMiniProject.csproj" />
+</Solution>

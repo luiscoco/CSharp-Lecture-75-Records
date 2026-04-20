@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\bin\Debug\net10.0\RecordInheritanceDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\bin\Debug\net10.0\RecordInheritanceDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\bin\Debug\net10.0\RecordInheritanceDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\bin\Debug\net10.0\RecordInheritanceDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\bin\Debug\net10.0\RecordInheritanceDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\obj\Debug\net10.0\RecordInheritanceDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\obj\Debug\net10.0\RecordInheritanceDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\obj\Debug\net10.0\RecordInheritanceDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\obj\Debug\net10.0\RecordInheritanceDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\obj\Debug\net10.0\RecordInheritanceDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\obj\Debug\net10.0\refint\RecordInheritanceDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\obj\Debug\net10.0\RecordInheritanceDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\obj\Debug\net10.0\RecordInheritanceDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordInheritanceDemo\obj\Debug\net10.0\ref\RecordInheritanceDemo.dll

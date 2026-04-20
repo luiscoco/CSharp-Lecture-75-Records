@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\bin\Debug\net10.0\RecordValidationDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\bin\Debug\net10.0\RecordValidationDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\bin\Debug\net10.0\RecordValidationDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\bin\Debug\net10.0\RecordValidationDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\bin\Debug\net10.0\RecordValidationDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\obj\Debug\net10.0\RecordValidationDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\obj\Debug\net10.0\RecordValidationDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\obj\Debug\net10.0\RecordValidationDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\obj\Debug\net10.0\RecordValidationDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\obj\Debug\net10.0\RecordValidationDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\obj\Debug\net10.0\refint\RecordValidationDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\obj\Debug\net10.0\RecordValidationDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\obj\Debug\net10.0\RecordValidationDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordValidationDemo\obj\Debug\net10.0\ref\RecordValidationDemo.dll

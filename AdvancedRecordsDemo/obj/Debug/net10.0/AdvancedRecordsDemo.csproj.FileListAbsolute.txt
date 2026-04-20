@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\bin\Debug\net10.0\AdvancedRecordsDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\bin\Debug\net10.0\AdvancedRecordsDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\bin\Debug\net10.0\AdvancedRecordsDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\bin\Debug\net10.0\AdvancedRecordsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\bin\Debug\net10.0\AdvancedRecordsDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\obj\Debug\net10.0\AdvancedRecordsDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\obj\Debug\net10.0\AdvancedRecordsDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\obj\Debug\net10.0\AdvancedRecordsDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\obj\Debug\net10.0\AdvancedRecordsDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\obj\Debug\net10.0\AdvancedRecordsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\obj\Debug\net10.0\refint\AdvancedRecordsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\obj\Debug\net10.0\AdvancedRecordsDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\obj\Debug\net10.0\AdvancedRecordsDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\AdvancedRecordsDemo\obj\Debug\net10.0\ref\AdvancedRecordsDemo.dll

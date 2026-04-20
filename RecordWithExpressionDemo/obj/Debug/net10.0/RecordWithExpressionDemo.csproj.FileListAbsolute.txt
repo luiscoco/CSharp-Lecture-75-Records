@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\bin\Debug\net10.0\RecordWithExpressionDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\bin\Debug\net10.0\RecordWithExpressionDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\bin\Debug\net10.0\RecordWithExpressionDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\bin\Debug\net10.0\RecordWithExpressionDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\bin\Debug\net10.0\RecordWithExpressionDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\obj\Debug\net10.0\RecordWithExpressionDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\obj\Debug\net10.0\RecordWithExpressionDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\obj\Debug\net10.0\RecordWithExpressionDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\obj\Debug\net10.0\RecordWithExpressionDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\obj\Debug\net10.0\RecordWithExpressionDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\obj\Debug\net10.0\refint\RecordWithExpressionDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\obj\Debug\net10.0\RecordWithExpressionDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\obj\Debug\net10.0\RecordWithExpressionDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordWithExpressionDemo\obj\Debug\net10.0\ref\RecordWithExpressionDemo.dll

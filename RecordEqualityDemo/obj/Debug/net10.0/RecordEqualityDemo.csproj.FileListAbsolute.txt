@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\bin\Debug\net10.0\RecordEqualityDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\bin\Debug\net10.0\RecordEqualityDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\bin\Debug\net10.0\RecordEqualityDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\bin\Debug\net10.0\RecordEqualityDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\bin\Debug\net10.0\RecordEqualityDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\obj\Debug\net10.0\RecordEqualityDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\obj\Debug\net10.0\RecordEqualityDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\obj\Debug\net10.0\RecordEqualityDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\obj\Debug\net10.0\RecordEqualityDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\obj\Debug\net10.0\RecordEqualityDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\obj\Debug\net10.0\refint\RecordEqualityDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\obj\Debug\net10.0\RecordEqualityDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\obj\Debug\net10.0\RecordEqualityDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordEqualityDemo\obj\Debug\net10.0\ref\RecordEqualityDemo.dll

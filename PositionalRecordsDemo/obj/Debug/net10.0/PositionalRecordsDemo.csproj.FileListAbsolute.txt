@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\bin\Debug\net10.0\PositionalRecordsDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\bin\Debug\net10.0\PositionalRecordsDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\bin\Debug\net10.0\PositionalRecordsDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\bin\Debug\net10.0\PositionalRecordsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\bin\Debug\net10.0\PositionalRecordsDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\obj\Debug\net10.0\PositionalRecordsDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\obj\Debug\net10.0\PositionalRecordsDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\obj\Debug\net10.0\PositionalRecordsDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\obj\Debug\net10.0\PositionalRecordsDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\obj\Debug\net10.0\PositionalRecordsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\obj\Debug\net10.0\refint\PositionalRecordsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\obj\Debug\net10.0\PositionalRecordsDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\obj\Debug\net10.0\PositionalRecordsDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\PositionalRecordsDemo\obj\Debug\net10.0\ref\PositionalRecordsDemo.dll

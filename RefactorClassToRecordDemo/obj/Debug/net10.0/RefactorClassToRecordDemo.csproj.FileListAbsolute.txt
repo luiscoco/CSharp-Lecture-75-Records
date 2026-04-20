@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\bin\Debug\net10.0\RefactorClassToRecordDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\bin\Debug\net10.0\RefactorClassToRecordDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\bin\Debug\net10.0\RefactorClassToRecordDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\bin\Debug\net10.0\RefactorClassToRecordDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\bin\Debug\net10.0\RefactorClassToRecordDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\obj\Debug\net10.0\RefactorClassToRecordDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\obj\Debug\net10.0\RefactorClassToRecordDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\obj\Debug\net10.0\RefactorClassToRecordDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\obj\Debug\net10.0\RefactorClassToRecordDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\obj\Debug\net10.0\RefactorClassToRecordDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\obj\Debug\net10.0\refint\RefactorClassToRecordDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\obj\Debug\net10.0\RefactorClassToRecordDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\obj\Debug\net10.0\RefactorClassToRecordDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RefactorClassToRecordDemo\obj\Debug\net10.0\ref\RefactorClassToRecordDemo.dll

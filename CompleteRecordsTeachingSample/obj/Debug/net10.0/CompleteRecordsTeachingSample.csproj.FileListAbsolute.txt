@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\bin\Debug\net10.0\CompleteRecordsTeachingSample.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\bin\Debug\net10.0\CompleteRecordsTeachingSample.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\bin\Debug\net10.0\CompleteRecordsTeachingSample.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\bin\Debug\net10.0\CompleteRecordsTeachingSample.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\bin\Debug\net10.0\CompleteRecordsTeachingSample.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\obj\Debug\net10.0\CompleteRecordsTeachingSample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\obj\Debug\net10.0\CompleteRecordsTeachingSample.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\obj\Debug\net10.0\CompleteRecordsTeachingSample.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\obj\Debug\net10.0\CompleteRecordsTeachingSample.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\obj\Debug\net10.0\CompleteRecordsTeachingSample.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\obj\Debug\net10.0\refint\CompleteRecordsTeachingSample.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\obj\Debug\net10.0\CompleteRecordsTeachingSample.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\obj\Debug\net10.0\CompleteRecordsTeachingSample.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\CompleteRecordsTeachingSample\obj\Debug\net10.0\ref\CompleteRecordsTeachingSample.dll

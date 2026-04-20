@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\bin\Debug\net10.0\SchoolRecordsMiniProject.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\bin\Debug\net10.0\SchoolRecordsMiniProject.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\bin\Debug\net10.0\SchoolRecordsMiniProject.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\bin\Debug\net10.0\SchoolRecordsMiniProject.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\bin\Debug\net10.0\SchoolRecordsMiniProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\obj\Debug\net10.0\SchoolRecordsMiniProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\obj\Debug\net10.0\SchoolRecordsMiniProject.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\obj\Debug\net10.0\SchoolRecordsMiniProject.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\obj\Debug\net10.0\SchoolRecordsMiniProject.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\obj\Debug\net10.0\SchoolRecordsMiniProject.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\obj\Debug\net10.0\refint\SchoolRecordsMiniProject.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\obj\Debug\net10.0\SchoolRecordsMiniProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\obj\Debug\net10.0\SchoolRecordsMiniProject.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\SchoolRecordsMiniProject\obj\Debug\net10.0\ref\SchoolRecordsMiniProject.dll

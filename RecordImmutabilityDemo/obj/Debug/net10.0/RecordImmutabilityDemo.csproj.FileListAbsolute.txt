@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\bin\Debug\net10.0\RecordImmutabilityDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\bin\Debug\net10.0\RecordImmutabilityDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\bin\Debug\net10.0\RecordImmutabilityDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\bin\Debug\net10.0\RecordImmutabilityDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\bin\Debug\net10.0\RecordImmutabilityDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\obj\Debug\net10.0\RecordImmutabilityDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\obj\Debug\net10.0\RecordImmutabilityDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\obj\Debug\net10.0\RecordImmutabilityDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\obj\Debug\net10.0\RecordImmutabilityDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\obj\Debug\net10.0\RecordImmutabilityDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\obj\Debug\net10.0\refint\RecordImmutabilityDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\obj\Debug\net10.0\RecordImmutabilityDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\obj\Debug\net10.0\RecordImmutabilityDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordImmutabilityDemo\obj\Debug\net10.0\ref\RecordImmutabilityDemo.dll

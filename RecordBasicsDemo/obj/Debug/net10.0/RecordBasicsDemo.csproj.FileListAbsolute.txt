@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\bin\Debug\net10.0\RecordBasicsDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\bin\Debug\net10.0\RecordBasicsDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\bin\Debug\net10.0\RecordBasicsDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\bin\Debug\net10.0\RecordBasicsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\bin\Debug\net10.0\RecordBasicsDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\obj\Debug\net10.0\RecordBasicsDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\obj\Debug\net10.0\RecordBasicsDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\obj\Debug\net10.0\RecordBasicsDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\obj\Debug\net10.0\RecordBasicsDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\obj\Debug\net10.0\RecordBasicsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\obj\Debug\net10.0\refint\RecordBasicsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\obj\Debug\net10.0\RecordBasicsDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\obj\Debug\net10.0\RecordBasicsDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 75 Records\RecordBasicsDemo\obj\Debug\net10.0\ref\RecordBasicsDemo.dll
